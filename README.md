@@ -1,2 +1,2 @@
 # Nitishcode
-Here i will uplaods codes of python
+Here i will uplaods codes of python basic 
